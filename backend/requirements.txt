@@ -1,6 +1,7 @@
 flask
 flask-cors
 pymongo
+dnspython
 bcrypt
 pyjwt
 python-dotenv
