@@ -1,0 +1,38 @@
+@media(max-width:700px){
+
+  .auth-page{
+
+    padding:15px;
+  }
+
+  .auth-box{
+
+    width:92%;
+
+    padding:28px 24px;
+  }
+
+  .auth-box h1{
+
+    font-size:58px;
+  }
+
+  .auth-box p{
+
+    font-size:18px;
+  }
+
+  .auth-box input{
+
+    padding:18px;
+
+    font-size:16px;
+  }
+
+  .auth-box button{
+
+    padding:18px;
+
+    font-size:20px;
+  }
+}

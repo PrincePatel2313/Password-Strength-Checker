@@ -1,0 +1,292 @@
+/* USERS PAGE */
+
+.users-page{
+
+  width:100%;
+
+  min-height:100vh;
+
+  padding:120px 40px 50px;
+
+  background:
+  linear-gradient(
+    rgba(0,0,0,0.82),
+    rgba(0,0,0,0.82)
+  ),
+  url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3");
+
+  background-size:cover;
+
+  background-position:center;
+
+  background-repeat:no-repeat;
+}
+
+/* TITLE */
+
+.users-page h1{
+
+  text-align:center;
+
+  font-size:52px;
+
+  color:white;
+
+  margin-bottom:50px;
+
+  font-weight:bold;
+}
+
+/* GRID */
+
+.users-grid{
+
+  width:100%;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(280px,1fr));
+
+  gap:35px;
+}
+
+/* CARD */
+
+.user-card{
+
+  background:rgba(0,0,0,0.82);
+
+  border-radius:28px;
+
+  padding:35px;
+
+  backdrop-filter:blur(8px);
+
+  box-shadow:
+  0 0 20px rgba(0,255,255,0.08);
+
+  transition:0.3s;
+}
+
+.user-card:hover{
+
+  transform:translateY(-5px);
+
+  box-shadow:
+  0 0 30px rgba(0,255,255,0.15);
+}
+
+/* USER TOP */
+
+.user-top{
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+  align-items:center;
+
+  margin-bottom:20px;
+}
+
+/* ICON */
+
+.user-icon{
+
+  font-size:40px;
+
+  color:#00d9ff;
+
+  margin-bottom:15px;
+}
+
+/* NAME */
+
+.user-top h2{
+
+  font-size:38px;
+
+  color:white;
+
+  text-align:center;
+
+  margin-bottom:10px;
+}
+
+/* EMAIL */
+
+.email-text{
+
+  text-align:center;
+
+  color:#cbd5e1;
+
+  font-size:19px;
+
+  margin-bottom:30px;
+
+  word-break:break-word;
+
+  line-height:30px;
+}
+
+/* USER DETAILS */
+
+.details-box{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:14px;
+}
+
+.detail-item{
+
+  width:100%;
+
+  display:flex;
+
+  align-items:center;
+
+  gap:12px;
+
+  padding:16px 20px;
+
+  border-radius:16px;
+
+  background:#e2e8f0;
+
+  color:#0f172a;
+
+  font-size:18px;
+
+  font-weight:bold;
+}
+
+.detail-item svg{
+
+  color:#0284c7;
+
+  font-size:20px;
+
+  flex-shrink:0;
+}
+
+/* REPORT TITLE */
+
+.report-list h3{
+
+  color:#00d9ff;
+
+  font-size:28px;
+
+  margin-bottom:22px;
+
+  text-align:center;
+}
+
+/* REPORT ITEM */
+
+.report-item{
+
+  width:100%;
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:18px 20px;
+
+  border-radius:16px;
+
+  margin-bottom:18px;
+
+  background:#e2e8f0;
+
+  color:#0f172a;
+
+  font-size:18px;
+
+  font-weight:bold;
+}
+
+/* LEFT */
+
+.report-left{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+}
+
+/* RIGHT */
+
+.report-right{
+
+  font-weight:bold;
+}
+
+/* NO REPORT */
+
+.no-report{
+
+  text-align:center;
+
+  color:#cbd5e1;
+
+  font-size:18px;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+  .users-page{
+
+    padding:100px 18px 40px;
+  }
+
+  .users-page h1{
+
+    font-size:40px;
+
+    line-height:50px;
+  }
+
+  .users-grid{
+
+    grid-template-columns:1fr;
+  }
+
+  .user-card{
+
+    padding:25px 18px;
+  }
+
+  .user-top h2{
+
+    font-size:30px;
+  }
+
+  .email-text{
+
+    font-size:16px;
+  }
+
+  .report-item{
+
+    flex-direction:column;
+
+    gap:10px;
+
+    text-align:center;
+  }
+}
