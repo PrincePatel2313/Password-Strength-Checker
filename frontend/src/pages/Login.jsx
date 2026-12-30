@@ -76,7 +76,7 @@ function Login() {
       setErrorMessage(
         error.response?.data?.message ||
         (error.request
-          ? "Cannot connect to server. Make sure the backend is running on port 5000."
+          ? "Cannot connect to server. Please check backend URL or try again later."
           : "Login Failed")
       );
 
